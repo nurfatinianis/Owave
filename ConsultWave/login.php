@@ -34,10 +34,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <body>
 <div class="auth-container">
     <div class="auth-left">
-        <div class="brand-logo">OWAVE <span>ACADEMIC CONSULTATION SYSTEM</span></div>
+        <div class="brand-logo">CONSULTWAVE <span>ACADEMIC CONSULTATION SYSTEM</span></div>
         <div class="auth-hero">
-            <h1>Welcome to OWAVE</h1>
-            <p>A simpler way to connect students and lecturers for meaningful academic conversations.</p>
+            <h1>Welcome to CONSULTWAVE</h1>
+            <p>A simpler way to connect students and lecturers for booking an academic slot.</p>
         </div>
         <div class="auth-features">
             <div class="feature-item"><strong>Book consultations</strong><br>Schedule at your convenience</div>
@@ -47,7 +47,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </div>
     <div class="auth-right">
         <div class="auth-box">
-            <div class="auth-subtitle">Sign in to OWAVE</div>
+            <div class="auth-subtitle">Sign in to CONSULTWAVE</div>
             <h2>Log in to your account</h2>
             <?php if ($error) echo "<p style='color:red; font-size:13px; margin-bottom:10px;'>$error</p>"; ?>
             <form method="POST">
