@@ -33,13 +33,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>OWAVE - Sign Up</title>
+    <title>CONSULTWAVE - Sign Up</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <div class="auth-container">
     <div class="auth-left">
-        <div class="brand-logo">OWAVE <span>CONSULTATION SYSTEM</span></div>
+        <div class="brand-logo">CONSULTWAVE <span>ACADEMIC CONSULTATION SYSTEM</span></div>
         <div class="auth-hero">
             <small style="font-size:10px; letter-spacing:1px; color:#7d6b85;">SUPPORT TODAY, BRIGHTER TOMORROWS</small>
             <h1>Join a community that values curious minds.</h1>
@@ -50,7 +50,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <div class="auth-right">
         <div class="auth-box">
             <div class="auth-subtitle">Create your account</div>
-            <h2>Get started with OWAVE</h2>
+            <h2>Get started with CONSULTWAVE</h2>
             <?php if ($msg) echo "<p style='color:red; font-size:13px; margin-bottom:10px;'>$msg</p>"; ?>
             <form method="POST">
                 <div class="form-group">

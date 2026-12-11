@@ -23,7 +23,7 @@ $next = $conn->query("SELECT b.*, s.slot_date, s.start_time, s.end_time, s.locat
 <div class="dashboard-layout">
     <div class="sidebar">
         <div>
-            <div class="brand-logo">CONSULTWAVE <span>CONSULTATION BOOKING SYSTEM</span></div>
+            <div class="brand-logo">CONSULTWAVE <span>ACADEMIC CONSULTATION SYSTEM</span></div>
             <div class="nav-section-title">Workspace</div>
             <div class="nav-links">
                 <a href="student_dashboard.php" class="active">Overview</a>

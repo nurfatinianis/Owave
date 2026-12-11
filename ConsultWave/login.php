@@ -65,7 +65,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 </div>
                 <button type="submit" class="btn-plum">Log in</button>
             </form>
-            <div class="auth-footer">New to OWAVE? <a href="signup.php">Create an account</a></div>
+            <div class="auth-footer">New to CONSULTWAVE? <a href="signup.php">Create an account</a></div>
         </div>
     </div>
 </div>
